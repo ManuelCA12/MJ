@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MJ Boss - Detalle de Producto</title>
+  <link rel="stylesheet" href="desc.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Judson:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ====================== FONDO ANIMADO CON RAYOS ====================== -->
+<div class="lightning-background">
+  <canvas id="lightningCanvas"></canvas>
+</div>
+
+<!-- ====================== HEADER FIJO ====================== -->
+<header class="header">
+  <a href="index.html">
+    <img src="img/logo-ne.png" alt="MJ Boss Logo" class="logo" />
+  </a>
+  <nav class="nav">
+    <a href="productos.html">← Volver</a>
+    <a href="#">Iniciar sesión</a>
+    <a href="#">Mi cuenta</a>
+    <a href="#">Contáctanos</a>
+    <div class="cart-container">
+      <img src="img/carrito.png" alt="Carrito" class="icon-cart" />
+      <span class="cart-badge">0</span>
+    </div>
+  </nav>
+</header>
+
+<!-- ====================== BARRA DE BÚSQUEDA ====================== -->
+<div class="search-container">
+  <input type="text" class="search-bar" placeholder="🔍 Buscar productos, proteínas, máquinas..." />
+  <button class="search-btn">Buscar</button>
+</div>
+
+<!-- ====================== CONTENIDO PRINCIPAL ====================== -->
+<main class="frame">
+
+  <!-- Card principal del producto -->
+  <div class="product-card">
+
+    <!-- Columna Izquierda: Imagen del Producto -->
+    <div class="product-image-section">
+      <div class="image-main-container">
+        <img src="img/prot.webp" alt="Proteína Gold Standard" class="main-product-img" />
+        <div class="image-glow"></div>
+      </div>
+
+      <!-- Thumbnails pequeños -->
+      <div class="image-thumbnails">
+        <img src="img/prot.webp" alt="Vista 1" class="thumb active" />
+        <img src="img/sup.jpeg" alt="Vista 2" class="thumb" />
+        <img src="img/sim.jpeg" alt="Vista 3" class="thumb" />
+      </div>
+    </div>
+
+    <!-- Columna Central: Información del Producto -->
+    <div class="product-info-section">
+      <div class="product-badge">🏆 BEST SELLER</div>
+
+      <h1 class="product-title">
+        Optimum Nutrition Gold Standard 100%<br>
+        <span class="highlight">Whey Doble Chocolate</span>
+      </h1>
+
+      <div class="rating-section">
+        <div class="stars">★★★★★</div>
+        <span class="reviews">(4.8 - 1,234 opiniones)</span>
+      </div>
+
+      <div class="price-section">
+        <span class="price-current">$1,588</span>
+        <span class="price-old">$2,100</span>
+        <span class="discount-badge">-24%</span>
+      </div>
+
+      <div class="stock-info">
+        <span class="stock-available">✓ En stock</span>
+        <span class="stock-count">Quedan 5 unidades</span>
+      </div>
+
+      <!-- Selector de sabor -->
+      <div class="flavor-selector">
+        <label class="selector-label">Sabor:</label>
+        <div class="flavor-options">
+          <button class="flavor-btn active" data-flavor="chocolate">
+            🍫 Chocolate
+          </button>
+          <button class="flavor-btn" data-flavor="vanilla">
+            🍦 Vainilla
+          </button>
+          <button class="flavor-btn" data-flavor="fresa">
+            🍓 Fresa
+          </button>
+        </div>
+      </div>
+
+      <!-- Cantidad -->
+      <div class="quantity-selector">
+        <label class="selector-label">Cantidad:</label>
+        <div class="quantity-controls">
+          <button class="qty-btn minus">−</button>
+          <input type="number" class="qty-input" value="1" min="1" max="5" />
+          <button class="qty-btn plus">+</button>
+        </div>
+      </div>
+
+      <!-- Botones de acción -->
+      <div class="action-buttons">
+        <button class="btn-add-cart">
+          🛒 Agregar al carrito
+        </button>
+        <button class="btn-buy-now">
+          ⚡ Comprar ahora
+        </button>
+      </div>
+
+      <!-- Información de envío -->
+      <div class="shipping-info">
+        <div class="shipping-item">
+          <span class="icon">🚚</span>
+          <div class="shipping-text">
+            <strong>Entrega GRATIS</strong>
+            <p>Jueves, 6 de noviembre</p>
+          </div>
+        </div>
+        <div class="shipping-item">
+          <span class="icon">📍</span>
+          <div class="shipping-text">
+            <strong>Mérida, 97302</strong>
+            <p><a href="#">Actualizar ubicación</a></p>
+          </div>
+        </div>
+        <div class="shipping-item">
+          <span class="icon">🔒</span>
+          <div class="shipping-text">
+            <strong>Compra 100% segura</strong>
+            <p>Garantía de calidad</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Columna Derecha: Especificaciones -->
+    <div class="product-specs-section">
+      <h3 class="specs-title">📋 Especificaciones Técnicas</h3>
+
+      <div class="specs-grid">
+        <div class="spec-item">
+          <span class="spec-label">Marca:</span>
+          <span class="spec-value">Optimum Nutrition</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">Sabor:</span>
+          <span class="spec-value">Chocolate</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">Raciones:</span>
+          <span class="spec-value">74 por envase</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">Peso:</span>
+          <span class="spec-value">2.27 Kilogramos</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">Libre de:</span>
+          <span class="spec-value">Sin Gluten</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">Tipo de dieta:</span>
+          <span class="spec-value">Sin gluten</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">Beneficios:</span>
+          <span class="spec-value">Crecimiento muscular</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">Fuente:</span>
+          <span class="spec-value">Suero de Leche</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">Cantidad:</span>
+          <span class="spec-value">2270.0 gramos</span>
+        </div>
+      </div>
+
+      <div class="recommended-use">
+        <h4>💪 Usos recomendados:</h4>
+        <ul>
+          <li>✓ Pre-entrenamiento</li>
+          <li>✓ Intra-entrenamiento</li>
+          <li>✓ Post-entrenamiento</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+
+<!-- ====================== FOOTER FIJO ====================== -->
+<footer class="footer">
+  <div class="MJ-boss-entrena">
+    MJ Boss — Entrena fuerte, Vive sano.<br>
+    Av. Reforma 123, Col. Centro, Mérida, Yuc. — Tel: (999) 123-4567
+  </div>
+  <img src="img/logo-ne.png" alt="MJ Boss" class="logo-footer" />
+</footer>
+
+<!-- ====================== JAVASCRIPT ====================== -->
+<script>
+  // ============== ANIMACIÓN DE RAYOS ==============
+  const canvas = document.getElementById('lightningCanvas');
+  const ctx = canvas.getContext('2d');
+
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+
+  window.addEventListener('resize', () => {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  });
+
+  class Lightning {
+    constructor() {
+      this.reset();
+    }
+
+    reset() {
+      this.x = Math.random() * canvas.width;
+      this.y = 0;
+      this.segments = [];
+      this.maxSegments = Math.floor(Math.random() * 15) + 10;
+      this.segmentLength = Math.random() * 30 + 20;
+      this.thickness = Math.random() * 2 + 1;
+      this.color = Math.random() > 0.5 ? 'rgba(255, 204, 0,' : 'rgba(100, 150, 255,';
+      this.opacity = Math.random() * 0.4 + 0.2;
+      this.fadeSpeed = Math.random() * 0.02 + 0.01;
+      this.active = true;
+    }
+
+    update() {
+      if (this.segments.length < this.maxSegments) {
+        const lastPoint = this.segments.length > 0
+                ? this.segments[this.segments.length - 1]
+                : { x: this.x, y: this.y };
+
+        this.segments.push({
+          x: lastPoint.x + (Math.random() - 0.5) * 50,
+          y: lastPoint.y + this.segmentLength
+        });
+      } else {
+        this.opacity -= this.fadeSpeed;
+        if (this.opacity <= 0) {
+          this.active = false;
+        }
+      }
+    }
+
+    draw() {
+      if (this.segments.length < 2) return;
+
+      ctx.strokeStyle = this.color + this.opacity + ')';
+      ctx.lineWidth = this.thickness;
+      ctx.shadowBlur = 10;
+      ctx.shadowColor = this.color + '0.6)';
+      ctx.lineCap = 'round';
+
+      ctx.beginPath();
+      ctx.moveTo(this.x, this.y);
+
+      for (let segment of this.segments) {
+        ctx.lineTo(segment.x, segment.y);
+      }
+
+      ctx.stroke();
+    }
+  }
+
+  let lightnings = [];
+  const maxLightnings = 2;
+
+  function createLightning() {
+    if (lightnings.length < maxLightnings && Math.random() < 0.015) {
+      lightnings.push(new Lightning());
+    }
+  }
+
+  function animateLightning() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    createLightning();
+
+    lightnings = lightnings.filter(lightning => {
+      lightning.update();
+      lightning.draw();
+      return lightning.active;
+    });
+
+    requestAnimationFrame(animateLightning);
+  }
+
+  animateLightning();
+
+  // ============== INTERACTIVIDAD ==============
+
+  // Selector de sabor
+  document.querySelectorAll('.flavor-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      document.querySelectorAll('.flavor-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+    });
+  });
+
+  // Control de cantidad
+  const qtyInput = document.querySelector('.qty-input');
+  const minusBtn = document.querySelector('.qty-btn.minus');
+  const plusBtn = document.querySelector('.qty-btn.plus');
+
+  minusBtn.addEventListener('click', () => {
+    let value = parseInt(qtyInput.value);
+    if (value > 1) qtyInput.value = value - 1;
+  });
+
+  plusBtn.addEventListener('click', () => {
+    let value = parseInt(qtyInput.value);
+    let max = parseInt(qtyInput.max);
+    if (value < max) qtyInput.value = value + 1;
+  });
+
+  // Thumbnails
+  document.querySelectorAll('.thumb').forEach(thumb => {
+    thumb.addEventListener('click', function() {
+      document.querySelectorAll('.thumb').forEach(t => t.classList.remove('active'));
+      this.classList.add('active');
+      document.querySelector('.main-product-img').src = this.src;
+    });
+  });
+
+  // Agregar al carrito
+  document.querySelector('.btn-add-cart').addEventListener('click', function() {
+    const badge = document.querySelector('.cart-badge');
+    let count = parseInt(badge.textContent);
+    count += parseInt(qtyInput.value);
+    badge.textContent = count;
+    badge.style.animation = 'none';
+    setTimeout(() => {
+      badge.style.animation = 'bounce 0.5s ease';
+    }, 10);
+
+    this.innerHTML = '✓ Agregado al carrito';
+    this.style.background = 'linear-gradient(135deg, #4CAF50, #45a049)';
+
+    setTimeout(() => {
+      this.innerHTML = '🛒 Agregar al carrito';
+      this.style.background = '';
+    }, 2000);
+  });
+
+  // Comprar ahora
+  document.querySelector('.btn-buy-now').addEventListener('click', function() {
+    alert('¡Procesando compra! 🚀');
+  });
+</script>
+
+</body>
+</html>

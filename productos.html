@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MJ Boss - Entrena Fuerte, Vive Sano</title>
+  <link rel="stylesheet" href="prod.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Judson:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ====================== FONDO ANIMADO CON RAYOS ====================== -->
+<div class="lightning-background">
+  <canvas id="lightningCanvas"></canvas>
+</div>
+
+<div class="frame">
+
+  <!-- ====================== HEADER ====================== -->
+  <header class="header">
+    <img class="logo" src="img/logo-ne.png" alt="MJ Boss Logo" />
+    <nav class="nav">
+      <a href="#">Iniciar sesión</a>
+      <a href="#">Mi cuenta</a>
+      <a href="#">Contáctanos</a>
+    </nav>
+  </header>
+
+  <!-- ====================== SLIDER HERO ====================== -->
+  <section class="hero-slider">
+    <div class="slider-container" id="sliderContainer">
+
+      <!-- Slide 1 -->
+      <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('img/slider1.png');">
+        <div class="slide-content">
+          <h1>💪 PROTEÍNAS DE CALIDAD</h1>
+          <p>Suplementos premium para tu mejor desempeño</p>
+          <a href="#proteinas" class="slide-cta">Ver Productos</a>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('img/slider2.png');">
+        <div class="slide-content">
+          <h1>🏋️ EQUIPAMIENTO PROFESIONAL</h1>
+          <p>Las mejores máquinas para tu entrenamiento</p>
+          <a href="#maquinas" class="slide-cta">Ver Equipos</a>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('img/slider3.png');">
+        <div class="slide-content">
+          <h1>🔥 ENTRENA FUERTE</h1>
+          <p>Todo lo que necesitas en un solo lugar</p>
+          <a href="#" class="slide-cta">Únete Ahora</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Flechas de navegación -->
+    <button class="slider-arrow prev" onclick="moveSlide(-1)">‹</button>
+    <button class="slider-arrow next" onclick="moveSlide(1)">›</button>
+
+    <!-- Dots de navegación -->
+    <div class="slider-controls">
+      <span class="slider-dot active" onclick="currentSlide(0)"></span>
+      <span class="slider-dot" onclick="currentSlide(1)"></span>
+      <span class="slider-dot" onclick="currentSlide(2)"></span>
+    </div>
+  </section>
+
+  <!-- ====================== CATEGORÍA: PROTEÍNAS ====================== -->
+  <section class="seccion" id="proteinas">
+    <h2 class="categoria-titulo">Proteínas</h2>
+    <div class="productos-grid">
+
+      <!-- Producto 1 -->
+      <div class="tarjeta">
+        <img src="img/sup.jpeg" alt="Suplemento" />
+        <h3>Suplemento</h3>
+        <p class="precio">Precio: $964</p>
+        <p class="cantidad">Cantidad: 5</p>
+        <a href="#" class="btn-ver-mas">Ver más</a>
+      </div>
+
+      <!-- Producto 2 -->
+      <div class="tarjeta">
+        <img src="img/prot.webp" alt="Proteína" />
+        <h3>Proteína</h3>
+        <p class="precio">Precio: $1,588</p>
+        <p class="cantidad">Cantidad: 7</p>
+        <a href="desc-produc.html" class="btn-ver-mas">Ver más</a>
+      </div>
+
+      <!-- Producto 3 -->
+      <div class="tarjeta">
+        <img src="img/sim.jpeg" alt="Fibra" />
+        <h3>Fibra</h3>
+        <p class="precio">Precio: $120</p>
+        <p class="cantidad">Cantidad: 4</p>
+        <a href="#" class="btn-ver-mas">Ver más</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====================== CATEGORÍA: MÁQUINAS ====================== -->
+  <section class="seccion" id="maquinas">
+    <h2 class="categoria-titulo">Máquinas</h2>
+    <div class="productos-grid">
+
+      <!-- Producto 4 -->
+      <div class="tarjeta">
+        <img src="img/multi.webp" alt="Maquina Multifuncional" />
+        <h3>Maquina Multifuncional</h3>
+        <p class="libre">Libre: No</p>
+        <a href="#" class="btn-ver-mas">Ver más</a>
+      </div>
+
+      <!-- Producto 5 -->
+      <div class="tarjeta">
+        <img src="img/pesas.jpeg" alt="Pesas" />
+        <h3>Pesas</h3>
+        <p class="libre">Libre: Sí</p>
+        <a href="#" class="btn-ver-mas">Ver más</a>
+      </div>
+
+      <!-- Producto 6 -->
+      <div class="tarjeta">
+        <img src="img/cami.jpeg" alt="Caminadora" />
+        <h3>Caminadora</h3>
+        <p class="libre">Libre: No</p>
+        <a href="#" class="btn-ver-mas">Ver más</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="footer">
+    <p class="MJ-boss-entrena">
+      MJ Boss — Entrena fuerte, Vive sano.<br />
+      Av. Reforma 123, Col. Centro, Mérida, Yuc. — Tel: (999) 123-4567
+    </p>
+    <img class="logo-footer" src="img/logo-ne.png" alt="MJ Boss" />
+  </footer>
+
+</div>
+
+<!-- ====================== JAVASCRIPT ====================== -->
+<script>
+  // ============== ANIMACIÓN DE RAYOS ==============
+  const canvas = document.getElementById('lightningCanvas');
+  const ctx = canvas.getContext('2d');
+
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+
+  window.addEventListener('resize', () => {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  });
+
+  class Lightning {
+    constructor() {
+      this.reset();
+    }
+
+    reset() {
+      this.x = Math.random() * canvas.width;
+      this.y = 0;
+      this.segments = [];
+      this.maxSegments = Math.floor(Math.random() * 20) + 15;
+      this.segmentLength = Math.random() * 30 + 20;
+      this.thickness = Math.random() * 3 + 1;
+      this.color = Math.random() > 0.5 ? 'rgba(255, 204, 0,' : 'rgba(100, 150, 255,';
+      this.opacity = Math.random() * 0.5 + 0.3;
+      this.fadeSpeed = Math.random() * 0.02 + 0.01;
+      this.active = true;
+    }
+
+    update() {
+      if (this.segments.length < this.maxSegments) {
+        const lastPoint = this.segments.length > 0
+                ? this.segments[this.segments.length - 1]
+                : { x: this.x, y: this.y };
+
+        this.segments.push({
+          x: lastPoint.x + (Math.random() - 0.5) * 50,
+          y: lastPoint.y + this.segmentLength
+        });
+      } else {
+        this.opacity -= this.fadeSpeed;
+        if (this.opacity <= 0) {
+          this.active = false;
+        }
+      }
+    }
+
+    draw() {
+      if (this.segments.length < 2) return;
+
+      ctx.strokeStyle = this.color + this.opacity + ')';
+      ctx.lineWidth = this.thickness;
+      ctx.shadowBlur = 15;
+      ctx.shadowColor = this.color + '0.8)';
+      ctx.lineCap = 'round';
+
+      ctx.beginPath();
+      ctx.moveTo(this.x, this.y);
+
+      for (let segment of this.segments) {
+        ctx.lineTo(segment.x, segment.y);
+      }
+
+      ctx.stroke();
+
+      // Glow extra
+      ctx.strokeStyle = this.color + (this.opacity * 0.3) + ')';
+      ctx.lineWidth = this.thickness * 3;
+      ctx.shadowBlur = 30;
+      ctx.stroke();
+    }
+  }
+
+  let lightnings = [];
+  const maxLightnings = 3;
+
+  function createLightning() {
+    if (lightnings.length < maxLightnings && Math.random() < 0.02) {
+      lightnings.push(new Lightning());
+    }
+  }
+
+  function animateLightning() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    createLightning();
+
+    lightnings = lightnings.filter(lightning => {
+      lightning.update();
+      lightning.draw();
+      return lightning.active;
+    });
+
+    requestAnimationFrame(animateLightning);
+  }
+
+  animateLightning();
+
+  // Crear partículas flotantes
+  function createParticles() {
+    const container = document.querySelector('.lightning-background');
+    for (let i = 0; i < 20; i++) {
+      const particle = document.createElement('div');
+      particle.className = 'particle';
+      particle.style.width = Math.random() * 4 + 2 + 'px';
+      particle.style.height = particle.style.width;
+      particle.style.left = Math.random() * 100 + '%';
+      particle.style.top = Math.random() * 100 + '%';
+      particle.style.animationDelay = Math.random() * 10 + 's';
+      particle.style.animationDuration = Math.random() * 10 + 10 + 's';
+      container.appendChild(particle);
+    }
+  }
+
+  createParticles();
+
+  // ============== SLIDER ==============
+  let currentIndex = 0;
+  const slides = document.querySelectorAll('.slide');
+  const dots = document.querySelectorAll('.slider-dot');
+  const totalSlides = slides.length;
+
+  let autoSlide = setInterval(() => moveSlide(1), 5000);
+
+  function moveSlide(direction) {
+    currentIndex += direction;
+
+    if (currentIndex >= totalSlides) {
+      currentIndex = 0;
+    } else if (currentIndex < 0) {
+      currentIndex = totalSlides - 1;
+    }
+
+    updateSlider();
+    resetAutoSlide();
+  }
+
+  function currentSlide(index) {
+    currentIndex = index;
+    updateSlider();
+    resetAutoSlide();
+  }
+
+  function updateSlider() {
+    const offset = -currentIndex * 100;
+    document.getElementById('sliderContainer').style.transform = `translateX(${offset}%)`;
+
+    dots.forEach((dot, index) => {
+      dot.classList.toggle('active', index === currentIndex);
+    });
+  }
+
+  function resetAutoSlide() {
+    clearInterval(autoSlide);
+    autoSlide = setInterval(() => moveSlide(1), 5000);
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') moveSlide(-1);
+    if (e.key === 'ArrowRight') moveSlide(1);
+  });
+
+  // Touch/swipe
+  let touchStartX = 0;
+  let touchEndX = 0;
+
+  document.querySelector('.hero-slider').addEventListener('touchstart', (e) => {
+    touchStartX = e.changedTouches[0].screenX;
+  });
+
+  document.querySelector('.hero-slider').addEventListener('touchend', (e) => {
+    touchEndX = e.changedTouches[0].screenX;
+    handleSwipe();
+  });
+
+  function handleSwipe() {
+    if (touchEndX < touchStartX - 50) moveSlide(1);
+    if (touchEndX > touchStartX + 50) moveSlide(-1);
+  }
+</script>
+
+</body>
+</html>
